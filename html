@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Raksha Bandhan | Padma Nabha Panda</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Playfair+Display:italic,wght@0,700;1,700&display=swap');
+
+        :root {
+            --science-blue: #00f2ff;
+            --philosophy-gold: #ffcc00;
+            --bg-dark: #0a0a0a;
+        }
+
+        body, html {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            height: 100%;
+            background-color: var(--bg-dark);
+            color: white;
+            font-family: 'Orbitron', sans-serif;
+            overflow-x: hidden;
+        }
+
+        /* Matrix/Science Background Animation */
+        #canvas-container {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            background: radial-gradient(circle, #1a1a1a 0%, #000 100%);
+        }
+
+        .container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            padding: 40px;
+            max-width: 800px;
+            box-shadow: 0 0 30px rgba(0, 242, 255, 0.2);
+            animation: float 6s ease-in-out infinite;
+        }
+
+        h1 {
+            font-size: 3rem;
+            color: var(--science-blue);
+            text-transform: uppercase;
+            letter-spacing: 5px;
+            margin-bottom: 10px;
+            text-shadow: 0 0 15px var(--science-blue);
+        }
+
+        .brother-name {
+            font-family: 'Playfair Display', serif;
+            font-size: 4rem;
+            color: var(--philosophy-gold);
+            margin: 20px 0;
+            animation: glow 2s ease-in-out infinite alternate;
+        }
+
+        .quote-section {
+            font-style: italic;
+            font-size: 1.2rem;
+            line-height: 1.6;
+            margin: 30px 0;
+            color: #ccc;
+        }
+
+        .dna-emoji {
+            display: inline-block;
+            animation: spin 4s linear infinite;
+            font-size: 2rem;
+        }
+
+        .rakhi-animation {
+            font-size: 5rem;
+            margin: 20px;
+            display: block;
+            animation: pulse 2s infinite;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .stat-item {
+            border: 1px solid var(--science-blue);
+            padding: 15px;
+            border-radius: 10px;
+            font-size: 0.9rem;
+        }
+
+        /* Animations */
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-20px); }
+        }
+
+        @keyframes glow {
+            from { text-shadow: 0 0 10px #ffcc00, 0 0 20px #ffcc00; }
+            to { text-shadow: 0 0 20px #ffaa00, 0 0 40px #ffaa00; }
+        }
+
+        @keyframes spin {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+            100% { transform: scale(1); }
+        }
+
+        .particle {
+            position: absolute;
+            pointer-events: none;
+            animation: moveParticles 10s linear infinite;
+        }
+
+        @keyframes moveParticles {
+            from { transform: translateY(100vh); }
+            to { transform: translateY(-10vh); }
+        }
+
+        footer {
+            margin-top: 50px;
+            font-size: 0.8rem;
+            opacity: 0.6;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="canvas-container"></div>
+
+    <div class="container">
+        <div class="glass-card">
+            <span class="rakhi-animation">🏮✨🪬✨🏮</span>
+            
+            <h1>Happy Raksha Bandhan</h1>
+            <div class="brother-name">Padma Nabha Panda</div>
+
+            <div class="quote-section">
+                "Science says we are made of stardust 🌌, but Philosophy says we are bound by an eternal bond ♾️. In the grand entropy of the universe, our brotherhood is the only constant."
+            </div>
+
+            <div class="stats-grid">
+                <div class="stat-item">
+                    🧬 <strong>Biological Bond:</strong> <br> Immutable DNA Connection
+                </div>
+                <div class="stat-item">
+                    ⚖️ <strong>Philosophy:</strong> <br> "Stoicism in Protection, Epicureanism in Fun"
+                </div>
+                <div class="stat-item">
+                    ⚛️ <strong>Quantum State:</strong> <br> Always Entangled (Ulajhna & Sulajhna)
+                </div>
+                <div class="stat-item">
+                    🛡️ <strong>Security Protocol:</strong> <br> Lifetime Protection Guaranteed
+                </div>
+            </div>
+
+            <p style="margin-top: 40px;">
+                <span class="dna-emoji">🧬</span> 
+                Best Brother in the Multiverse 
+                <span class="dna-emoji">🧬</span>
+            </p>
+
+            <div style="font-size: 1.5rem; margin-top: 20px;">
+                🚀 📖 🧪 🕉️ 💻 🌌
+            </div>
+        </div>
+
+        <footer>
+            Executed in Pythonic Logic & Philosophical Love | 2026
+        </footer>
+    </div>
+
+    <script>
+        // Simple Particle Generator for Science/Tech feel
+        const container = document.getElementById('canvas-container');
+        const emojis = ['⚛️', '🧬', '🌌', '✨', '💎', '🛡️'];
+
+        function createParticle() {
+            const particle = document.createElement('div');
+            particle.className = 'particle';
+            particle.style.left = Math.random() * 100 + 'vw';
+            particle.style.fontSize = (Math.random() * 20 + 10) + 'px';
+            particle.style.opacity = Math.random();
+            particle.innerText = emojis[Math.floor(Math.random() * emojis.length)];
+            
+            const duration = Math.random() * 5 + 5;
+            particle.style.animationDuration = duration + 's';
+            
+            container.appendChild(particle);
+
+            setTimeout(() => {
+                particle.remove();
+            }, duration * 1000);
+        }
+
+        setInterval(createParticle, 300);
+    </script>
+</body>
+</html>
